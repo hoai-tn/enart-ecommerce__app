@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Expo (SDK 54) + React Native cross-platform app (iOS, Android, Web) for an e-commerce application. Built with React 19, TypeScript (strict mode), and Expo Router for file-based navigation.
+Expo (SDK 54) + React Native cross-platform app (iOS, Android, Web) for an Tech e-commerce application. Built with React 19, TypeScript (strict mode), and Expo Router for file-based navigation.
 
 ## Commands
 

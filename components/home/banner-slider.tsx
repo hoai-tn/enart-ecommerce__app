@@ -8,7 +8,7 @@ import {
   ViewToken,
 } from "react-native";
 import { Text, useTheme } from "react-native-paper";
-import { Image } from "expo-image";
+import { Image, ImageSource } from "expo-image";
 
 interface BannerItem {
   id: string;
@@ -16,7 +16,7 @@ interface BannerItem {
   subtitle: string;
   backgroundColor: string;
   textColor: string;
-  image: ReturnType<typeof require>;
+  image: ImageSource;
 }
 
 const banners: BannerItem[] = [
