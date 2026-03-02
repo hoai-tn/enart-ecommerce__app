@@ -4,26 +4,68 @@
  */
 
 import { Platform } from 'react-native';
+import { MD3LightTheme, MD3DarkTheme } from 'react-native-paper';
 
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+const primaryOrange = '#EE4D2D';
+const primaryOrangeLight = '#FF6633';
+const primaryOrangeDark = '#D73211';
 
 export const Colors = {
   light: {
     text: '#11181C',
     background: '#fff',
-    tint: tintColorLight,
+    tint: primaryOrange,
     icon: '#687076',
     tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
+    tabIconSelected: primaryOrange,
+    primary: primaryOrange,
+    primaryLight: primaryOrangeLight,
+    primaryDark: primaryOrangeDark,
+    surface: '#fff',
+    surfaceVariant: '#FFF5F2',
   },
   dark: {
     text: '#ECEDEE',
     background: '#151718',
-    tint: tintColorDark,
+    tint: primaryOrangeLight,
     icon: '#9BA1A6',
     tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
+    tabIconSelected: primaryOrangeLight,
+    primary: primaryOrange,
+    primaryLight: primaryOrangeLight,
+    primaryDark: primaryOrangeDark,
+    surface: '#1E2022',
+    surfaceVariant: '#2A1F1C',
+  },
+};
+
+export const PaperLightTheme = {
+  ...MD3LightTheme,
+  colors: {
+    ...MD3LightTheme.colors,
+    primary: primaryOrange,
+    primaryContainer: '#FFDDD3',
+    onPrimaryContainer: primaryOrangeDark,
+    secondary: primaryOrangeLight,
+    secondaryContainer: '#FFE8E0',
+    onSecondaryContainer: '#5C1900',
+    surface: '#fff',
+    surfaceVariant: '#FFF5F2',
+  },
+};
+
+export const PaperDarkTheme = {
+  ...MD3DarkTheme,
+  colors: {
+    ...MD3DarkTheme.colors,
+    primary: primaryOrangeLight,
+    primaryContainer: '#93000A',
+    onPrimaryContainer: '#FFDAD6',
+    secondary: primaryOrange,
+    secondaryContainer: '#5C1900',
+    onSecondaryContainer: '#FFE8E0',
+    surface: '#1E2022',
+    surfaceVariant: '#2A1F1C',
   },
 };
 
