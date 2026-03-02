@@ -1,5 +1,6 @@
 import type { ApiProduct } from "@/services/api/types/product.types";
 import { Image } from "expo-image";
+import { useRouter } from "expo-router";
 import React from "react";
 import { StyleSheet, View } from "react-native";
 import { Card, Text, useTheme } from "react-native-paper";
@@ -10,9 +11,14 @@ interface ProductCardProps {
 
 function ProductCard({ product }: ProductCardProps) {
   const theme = useTheme();
+  const router = useRouter();
 
   return (
-    <Card style={styles.card} mode="elevated">
+    <Card
+      style={styles.card}
+      mode="elevated"
+      onPress={() => router.push(`/product/${product.id}`)}
+    >
       <View style={styles.imageContainer}>
         <Image
           source={product.thumbnailUrl}
